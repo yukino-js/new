@@ -2,5 +2,6 @@
   "files.associations": {
     "flake.lock": "json",
     "*.css": "tailwindcss"
-  }
+  },
+  "editor.defaultFormatter": "oxc.oxc-vscode"
 }

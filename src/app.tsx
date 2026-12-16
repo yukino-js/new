@@ -1,5 +1,10 @@
-import { createRoot } from 'react-dom/client';
-import Home from './home';
+import { render } from 'preact';
+// import Home from './home';
+import RootLayout from './ui/root-layout';
 
-const root = createRoot(document.body);
-root.render(<Home />);
+render(
+  <RootLayout>
+    <h2>Demo</h2>
+  </RootLayout>,
+  document.body,
+);
