@@ -1,1 +1,14 @@
 @import 'tailwindcss';
+@plugin 'daisyui';
+
+.drag {
+  /* Allow dragging the window. */
+  @apply [-webkit-app-region:drag];
+  -webkit-app-region: drag;
+}
+
+/* And note that if you have made the whole window draggable, you must also mark buttons as non-draggable, otherwise it would be impossible for users to click on them */
+.no-drag {
+  @apply [-webkit-app-region:no-drag];
+  -webkit-app-region: no-drag;
+}
