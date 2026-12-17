@@ -1,14 +1,14 @@
 {
-  "name": "my-app",
-  "productName": "my-app",
-  "version": "1.0.0",
+  "name": "electron",
+  "productName": "electron",
+  "version": "0.0.0",
   "private": true,
   "description": "My Electron application description",
   "keywords": [],
   "license": "MIT",
   "author": {
-    "name": "hangtiancheng.htc",
-    "email": "hangtiancheng.htc@taobao.com"
+    "name": "hangtiancheng",
+    "email": "yukino161043261@gmail.com"
   },
   "main": ".vite/build/main.cjs",
   "scripts": {
