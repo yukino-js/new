@@ -1,0 +1,7 @@
+allowBuilds:
+  electron-winstaller: true
+
+nodeLinker: hoisted
+
+packages:
+  - electron
